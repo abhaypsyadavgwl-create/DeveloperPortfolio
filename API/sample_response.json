@@ -1,0 +1,6 @@
+{
+    "userId": 1,
+    "id": 1,
+    "title": "Example title from a JSONPlaceholder post",
+    "body": "This file illustrates the JSON response structure. Run api_client.py to retrieve the live response."
+}
